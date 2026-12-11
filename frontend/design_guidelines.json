@@ -1,0 +1,288 @@
+{
+  "project_title": "Muthu M Prasanna — DevOps & AWS Cloud Engineer Portfolio",
+  "theme": "Futuristic Dark Technology / Cloud Infrastructure / DevOps Command Center",
+  "emotional_archetype": "ARCHETYPE 4 / ARCHETYPE 7 Hybrid: High-Tech Infrastructure Command Center with Electric Precision",
+  "persona_context": {
+    "target_audience": "Tech CTOs, Cloud Architecture Directors, Engineering Managers, DevOps Hiring Leads, Venture-backed Founders seeking elite infrastructure automation",
+    "core_narrative": "Zero-Downtime Infrastructure Architect & Cloud Orchestrator from Chennai, India, merging immutable infrastructure, CI/CD automated flow, Kubernetes scale, and GenAI-powered SRE operations.",
+    "tone": "Ultra-precise, cinematic, authoritative, mission-critical, high-craft dark mode"
+  },
+  "color_palette": {
+    "background_primary": "#050816",
+    "background_secondary": "#0B1120",
+    "card_background": "#111827",
+    "card_background_elevated": "#162032",
+    "primary_accent": "#00D4FF",
+    "secondary_accent": "#8B5CF6",
+    "highlight_emerald": "#00FFA3",
+    "text_main": "#FFFFFF",
+    "text_secondary": "#A1A1AA",
+    "text_muted": "#64748B",
+    "border_subtle": "rgba(0, 212, 255, 0.14)",
+    "border_active": "rgba(0, 212, 255, 0.5)",
+    "border_purple": "rgba(139, 92, 246, 0.25)",
+    "glow_cyan": "0 0 25px rgba(0, 212, 255, 0.25)",
+    "glow_purple": "0 0 25px rgba(139, 92, 246, 0.25)",
+    "glow_emerald": "0 0 20px rgba(0, 255, 163, 0.22)"
+  },
+  "typography": {
+    "google_fonts_url": "https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Syne:wght@600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap",
+    "display_font": "'Syne', sans-serif",
+    "body_font": "'Plus Jakarta Sans', -apple-system, sans-serif",
+    "code_font": "'JetBrains Mono', monospace",
+    "hierarchy": {
+      "hero_h1": "text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight font-display leading-[1.08]",
+      "section_h2": "text-2xl sm:text-3xl lg:text-4xl font-bold tracking-tight font-display",
+      "card_h3": "text-xl sm:text-2xl font-bold tracking-tight font-display",
+      "eyebrow_label": "text-xs font-mono uppercase tracking-[0.22em] text-[#00D4FF]",
+      "body_base": "text-base leading-relaxed text-[#A1A1AA] font-sans",
+      "body_lead": "text-lg sm:text-xl leading-relaxed text-[#D1D5DB] font-sans"
+    }
+  },
+  "signature_design_moments": {
+    "on_load_hero_reveal": "Kinetic line-by-line staggered text reveal utilizing CSS/Framer-motion clip-path & translateY from 100% to 0% with cubic-bezier(0.16, 1, 0.3, 1)",
+    "editorial_marquee": "One slow, whisper-quiet horizontal ticker with gap-16 between cloud infrastructure guarantees and tech competencies using react-fast-marquee or CSS keyframes",
+    "canvas_3d_infrastructure": "Full-screen interactive Three.js/Canvas scene featuring rotating wireframe cloud core, 6 orbiting container pods, particle flow paths representing data telemetry, and interactive mouse parallax angle tilt",
+    "interactive_pipeline_simulator": "DevOps Workflow node graph with animated traveling data packets across Developer -> Git -> Jenkins -> Docker -> AWS EC2 nodes, allowing step clicks to trigger log terminal inspect drawer",
+    "aws_architecture_matrix": "Interactive topology map with animated pulsing SVG connectors connecting VPC, ALB, Auto Scaling EC2, S3, RDS, CloudFront, and CloudWatch metrics",
+    "custom_cyber_cursor": "Two-layer desktop cursor: cyan pinpoint dot with laggy purple trailing ring that expands on interactive link/button hovers",
+    "original_svg_logo": {
+      "concept": "Geometric isometric cloud cube fused with continuous infinite deploy loop and AWS chevron angle in cyan #00D4FF and violet #8B5CF6",
+      "svg_code": "<svg width='36' height='36' viewBox='0 0 36 36' fill='none' xmlns='http://www.w3.org/2000/svg'><path d='M18 3L31 10.5V25.5L18 33L5 25.5V10.5L18 3Z' stroke='#00D4FF' stroke-width='2' stroke-linejoin='round'/><path d='M18 10L25 14V22L18 26L11 22V14L18 10Z' fill='rgba(0,212,255,0.08)' stroke='#8B5CF6' stroke-width='1.5'/><circle cx='18' cy='18' r='3.5' fill='#00FFA3'/><path d='M18 3V10M31 10.5L25 14M31 25.5L25 22M18 33V26M5 25.5L11 22M5 10.5L11 14' stroke='#00D4FF' stroke-width='1.2' stroke-linecap='round' stroke-dasharray='2 2'/></svg>"
+    }
+  },
+  "image_assets": {
+    "avatar_engineer_3d": {
+      "url": "https://images.unsplash.com/photo-1646773777979-8242c6ee91c7?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Njl8MHwxfHNlYXJjaHw0fHxmdXR1cmlzdGljJTIwM2QlMjBkZXZlbG9wZXIlMjBhdmF0YXIlMjBjeWJlcnB1bmt8ZW58MHx8fHwxNzk2OTg1MjU2fDA&ixlib=rb-4.1.0&q=85",
+      "alt": "Futuristic 3D Cloud Engineer Specialist Portrait",
+      "placement": "About Section - Engineer Hologram Frame with glowing cyan border and ambient back-glow"
+    },
+    "og_share_and_ambient_texture": {
+      "url": "https://images.unsplash.com/photo-1644088379091-d574269d422f?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NTN8MHwxfHNlYXJjaHwxfHx0ZWNobm9sb2d5JTIwYWJzdHJhY3QlMjBuZXR3b3JrfGVufDB8fHx8MTc5Njk4NTI2NXww&ixlib=rb-4.1.0&q=85",
+      "alt": "Abstract Neural Cloud Mesh Network Background",
+      "placement": "Subtle low-opacity (5%) mesh background overlay in Hero and Projects sections"
+    },
+    "cyber_circuit_accent": {
+      "url": "https://images.unsplash.com/photo-1727434032773-af3cd98375ba?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NTN8MHwxfHNlYXJjaHw0fHx0ZWNobm9sb2d5JTIwYWJzdHJhY3QlMjBuZXR3b3JrfGVufDB8fHx8MTc5Njk4NTI2NXww&ixlib=rb-4.1.0&q=85",
+      "alt": "Cybernetic Circuit Data Flow",
+      "placement": "DevOps Workflow section ambient texture"
+    }
+  },
+  "layout_and_sections": [
+    {
+      "section_id": "navbar",
+      "component": "Navbar",
+      "layout": "Fixed top-0 left-0 right-0 z-50 h-20 px-4 sm:px-8 flex items-center justify-between transition-all duration-300",
+      "surface": "Crystal glassmorphism with backdrop-blur-xl bg-[#050816]/80 border-b border-[#00D4FF]/15",
+      "details": "Includes original SVG Logo Mark, brand name 'Muthu M Prasanna // SRE', 7 primary desktop links (About, Skills, Experience, Architecture, Workflow, Projects, Contact), status beacon 'AWS Certified / Open to Roles', and primary CTA 'Initiate Contact' button with animated gradient border. Responsive mobile overlay menu with glassmorphism."
+    },
+    {
+      "section_id": "hero",
+      "component": "HeroSection",
+      "layout": "Relative min-h-screen pt-24 pb-16 flex flex-col justify-center overflow-hidden",
+      "features": [
+        "Interactive 3D Three.js/Canvas scene background with floating cloud geometry, orbiting docker/k8s nodes, animated light trails, and mouse tracking",
+        "Kinetic signature line-by-line reveal: 'ARCHITECTING RESILIENT CLOUD INFRASTRUCTURE & AUTOMATED CI/CD SYSTEMS'",
+        "Sub-headline at text-xl text-[#A1A1AA] describing automated Kubernetes orchestration, Terraform IaC, and AWS cloud reliability",
+        "Action cluster: 'Explore Architecture' (cyan glowing CTA) + 'View CI/CD Pipeline' (ghost button with violet border)",
+        "Live Cloud Telemetry Badge: '99.99% UPTIME TARGET • CHENNAI, IN (UTC+5:30) • 250+ DEPLOYMENTS AUTOMATED'",
+        "Animated scroll indicator with micro bouncing mouse graphic and 'DISCOVER ARCHITECTURE' caption"
+      ]
+    },
+    {
+      "section_id": "editorial-marquee",
+      "component": "EditorialMarquee",
+      "layout": "py-6 border-y border-[#00D4FF]/15 bg-[#0B1120]/60 backdrop-blur-md overflow-hidden",
+      "details": "Slow-speed kinetic ticker featuring alternating mono typography and cyan/emerald status dots: AWS ECS // TERRAFORM IAC // DOCKER CONTAINERIZATION // KUBERNETES K8S // ARGO CD // JENKINS AUTOMATION // PROMETHEUS & GRAFANA // CLOUDWATCH // GENAI SRE TELEMETRY // ZERO-DOWNTIME ROLLOUTS"
+    },
+    {
+      "section_id": "about",
+      "component": "AboutSection",
+      "layout": "py-24 px-4 sm:px-8 max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 items-center",
+      "features": [
+        "Left col (5 cols): 3D holographic portrait card with cybernetic avatar image, animated scanner beam line, and live status beacon 'Production Systems Active'",
+        "Right col (7 cols): Narrative bio of Muthu M Prasanna highlighting AWS Cloud Architect & DevOps journey, passion for high-reliability systems and GenAI infra automation",
+        "4 High-Density Stat Cards in grid-cols-2 sm:grid-cols-4 gap-4: '99.99% Availability', '4x Faster Deploys', '30+ Cloud Services', 'Athena Solutions Track Record'"
+      ]
+    },
+    {
+      "section_id": "skills",
+      "component": "SkillsSection",
+      "layout": "py-24 px-4 sm:px-8 max-w-7xl mx-auto",
+      "categories": [
+        {
+          "title": "AWS Cloud Services",
+          "items": ["EC2", "S3", "VPC", "IAM", "ECS / EKS", "CloudFront", "Route 53", "CloudWatch", "RDS", "ALB / NLB", "Auto Scaling"]
+        },
+        {
+          "title": "DevOps & Infrastructure as Code",
+          "items": ["Terraform", "Docker", "Kubernetes", "Ansible", "Linux Shell Scripting", "GitOps", "ArgoCD", "Helm"]
+        },
+        {
+          "title": "CI/CD & Delivery Pipelines",
+          "items": ["GitHub Actions", "Jenkins", "AWS CodePipeline", "GitLab CI", "SonarQube", "Trivy Security Scanning"]
+        },
+        {
+          "title": "Monitoring, SRE & Observability",
+          "items": ["Prometheus", "Grafana", "AWS CloudWatch Logs & Alarms", "ELK Stack", "Datadog", "PagerDuty Integration"]
+        },
+        {
+          "title": "AI & Generative AI for DevOps",
+          "items": ["Amazon Bedrock", "LangChain Automation", "Claude Code / CodeWhisperer", "AIOps Incident Remediation", "LLM Fine-tuning Pipelines"]
+        }
+      ],
+      "visual_treatment": "Glassmorphism cards with glowing border on hover, interactive proficiency meters, authentic SVG technology badges, and category tabs"
+    },
+    {
+      "section_id": "workflow",
+      "component": "DevOpsWorkflow",
+      "layout": "py-24 px-4 sm:px-8 max-w-7xl mx-auto",
+      "title": "Interactive Automated CI/CD Pipeline Visualizer",
+      "features": [
+        "Visual 7-node pipeline: [1. Developer Commit] -> [2. GitHub Repo] -> [3. Jenkins CI Trigger] -> [4. Docker Build & Test] -> [5. Security Scan (Trivy)] -> [6. AWS EC2/ECS Deploy] -> [7. Production Live (CloudWatch)]",
+        "Animated glowing data pulses traveling along SVG connector lines",
+        "Clickable stages opening an interactive Command Console Drawer with sample build scripts, shell commands, and deployment telemetry logs"
+      ]
+    },
+    {
+      "section_id": "architecture",
+      "component": "AWSArchitecture",
+      "layout": "py-24 px-4 sm:px-8 max-w-7xl mx-auto",
+      "title": "Interactive AWS Cloud Architecture Blueprint",
+      "features": [
+        "Command-Center visual grid diagram representing a highly available Multi-AZ VPC deployment",
+        "Nodes for Users -> CloudFront CDN -> Route53 -> Internet Gateway -> Public Subnet (Application Load Balancer) -> Private Subnets (Auto Scaling EC2 / Docker containers) -> Database Subnet (Multi-AZ RDS) -> S3 Asset Vault & CloudWatch Logs",
+        "Interactive hover inspector: hovering any AWS service card highlights its ingress/egress data paths and displays latency/security specs"
+      ]
+    },
+    {
+      "section_id": "experience",
+      "component": "ExperienceSection",
+      "layout": "py-24 px-4 sm:px-8 max-w-6xl mx-auto",
+      "title": "Professional Experience & Engineering Milestones",
+      "timeline_data": [
+        {
+          "role": "DevOps Engineer & AWS Cloud Specialist",
+          "company": "Athena Solutions",
+          "period": "Recent - Present",
+          "location": "Chennai, Tamil Nadu, India",
+          "highlights": [
+            "Architected automated CI/CD deployment pipelines cutting release time by 65% with zero rollback incidents",
+            "Provisioned secure, compliant AWS VPC environments, EC2 Auto Scaling groups, and RDS Multi-AZ clusters via Terraform IaC",
+            "Implemented end-to-end telemetry monitoring using Prometheus, Grafana, and CloudWatch synthetic alarms",
+            "Integrated containerized workloads using Docker and orchestrated zero-downtime rolling updates"
+          ]
+        },
+        {
+          "role": "Associate Cloud Infrastructure Engineer",
+          "company": "Athena Solutions",
+          "period": "Foundational Milestone",
+          "location": "Chennai, Tamil Nadu, India",
+          "highlights": [
+            "Managed Linux enterprise server administration, IAM granular role-based security policies, and backup lifecycles",
+            "Automated routine infrastructure audits and log aggregation via customized Bash & Python automation scripts",
+            "Configured Application Load Balancers with SSL termination and Route 53 health-check failovers"
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "projects",
+      "component": "ProjectsSection",
+      "layout": "py-24 px-4 sm:px-8 max-w-7xl mx-auto",
+      "title": "Mission-Critical Cloud Projects & Production Artifacts",
+      "features": [
+        "Card 1: 'Enterprise Multi-Tier Web Application on AWS' — Full VPC, ALB, Auto-Scaling EC2, RDS PostgreSQL, S3, CloudFront & WAF with automated Terraform deployment scripts",
+        "Card 2: 'Zero-Downtime Microservices CI/CD Pipeline' — GitHub Webhook -> Jenkins Master/Slave -> Docker multi-stage build -> Trivy vulnerability scan -> AWS ECS Fargate deploy with blue-green traffic switching",
+        "Card 3: 'Autonomous AIOps Incident Triaging Agent' — Generative AI cloud agent analyzing CloudWatch real-time error streams and proposing automated remediation playbook execution",
+        "Card 4: 'Kubernetes Multi-Cluster Monitoring & Alerting Matrix' — Prometheus operator, Grafana dark dashboards, Loki log aggregation, and PagerDuty alert escalation matrix",
+        "Interactive Project Modal dialog detailing architecture decisions, IaC code snippets, and live demo/repository links"
+      ]
+    },
+    {
+      "section_id": "ai-devops",
+      "component": "AIGenerativeDevOps",
+      "layout": "py-24 px-4 sm:px-8 max-w-7xl mx-auto",
+      "title": "Generative AI & Autonomous Cloud Operations",
+      "features": [
+        "4 Innovation Concept Cards: 'LLM-Assisted Root Cause Analysis', 'Natural Language Infrastructure as Code Synthesis', 'Automated Post-Mortem Documentation Agents', 'Predictive Resource Auto-Scaling via ML Telemetry'",
+        "Interactive AI Prompt Terminal allowing visitors to test sample DevOps prompts (e.g., 'Generate Terraform VPC with 2 public & 2 private subnets' or 'Explain 504 Gateway Timeout triage steps') and see instant simulated responses"
+      ]
+    },
+    {
+      "section_id": "education-certifications",
+      "component": "EducationCertifications",
+      "layout": "py-24 px-4 sm:px-8 max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-8",
+      "features": [
+        "Education Cards: Formal Engineering Degrees with academic credentials, foundational computer networks, and distributed systems honors",
+        "Certifications: AWS Certified Solutions Architect / Cloud Practitioner badge with animated verification glow, credential ID, and verification link"
+      ]
+    },
+    {
+      "section_id": "contact",
+      "component": "ContactSection",
+      "layout": "py-24 px-4 sm:px-8 max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12",
+      "features": [
+        "Left col (5 cols): Direct communication channels, Location: Chennai, India, PGP Public Key / Security footprint, fast response SLA guarantee (under 12 hours), LinkedIn and GitHub profile links",
+        "Right col (7 cols): High-polish glassmorphism contact form with fields for Name, Email, Subject/Role, Message, and 'Deploy Transmission' button with submission state feedback via sonner toast notification"
+      ]
+    },
+    {
+      "section_id": "footer",
+      "component": "Footer",
+      "layout": "py-16 px-4 sm:px-8 border-t border-[#00D4FF]/15 bg-[#050816]",
+      "features": [
+        "Massive aesthetic brand mark typography 'PRASANNA.DEVOPS'",
+        "Live system status badge: 'ALL SYSTEMS OPERATIONAL (GREEN)'",
+        "Quick navigation links, social links, copyright, and subtle back-to-top floating control"
+      ]
+    }
+  ],
+  "testing_and_accessibility_spec": {
+    "data_testids_required": [
+      "navbar-logo",
+      "navbar-link-about",
+      "navbar-link-skills",
+      "navbar-link-experience",
+      "navbar-link-workflow",
+      "navbar-link-architecture",
+      "navbar-link-projects",
+      "navbar-link-contact",
+      "navbar-contact-button",
+      "mobile-menu-trigger",
+      "hero-primary-cta",
+      "hero-secondary-cta",
+      "hero-telemetry-status",
+      "skills-category-tabs",
+      "workflow-stage-node",
+      "workflow-inspect-button",
+      "architecture-inspect-card",
+      "project-card",
+      "project-view-details-button",
+      "project-modal-dialog",
+      "ai-prompt-input",
+      "ai-prompt-submit-button",
+      "contact-form-name",
+      "contact-form-email",
+      "contact-form-message",
+      "contact-form-submit-button",
+      "scroll-to-top-button"
+    ],
+    "accessibility_rules": [
+      "Color contrast AA compliant across all text elements (minimum 4.5:1 against #050816 & #111827)",
+      "Respects prefers-reduced-motion: animation transforms and canvas particle speeds gracefully tone down",
+      "Focus visible rings with 2px cyan outline (#00D4FF) and 2px offset for keyboard navigation",
+      "Semantic HTML tags (header, nav, main, section, article, footer)"
+    ]
+  },
+  "instructions_to_main_agent": [
+    "Load Google Fonts 'Syne' (600,700,800), 'Plus Jakarta Sans' (400,500,600,700), and 'JetBrains Mono' (400,500) directly in index.html.",
+    "Implement smooth scrolling using the pre-installed 'lenis' library in App.js or main entry.",
+    "Build the 3D Hero scene using Three.js or lightweight interactive HTML5 Canvas with orbiting geometric containers, wireframe nodes, and glowing particle stream paths.",
+    "Ensure the custom cyber cursor runs on non-touch desktop screens only (window.matchMedia('(pointer: fine)')).",
+    "Keep all cards in dark theme (#111827) with 1px border (#00D4FF at 15-20% opacity) and glassmorphism backdrop-blur.",
+    "Use 'sonner' for contact form toast feedback upon transmission submission.",
+    "All interactive and key informational elements MUST have the specified data-testid attributes.",
+    "Keep the entire code in JavaScript (.js and .jsx files) as per project conventions."
+  ]
+}
