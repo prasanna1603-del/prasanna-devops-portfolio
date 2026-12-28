@@ -17,8 +17,8 @@ export const education = [
 
 export const certifications = [
   {
-    name: "DevOps & AWS Cloud Course",
-    institution: "Greens Technology",
+    name: "DevOps & AWS",
+    institution: "Greens Technology, Chennai",
     year: "2026",
   },
 ];

@@ -17,7 +17,7 @@ export default function Skills() {
         <SectionHeading
           eyebrow="TECHNICAL SKILLS"
           title="A hands-on toolkit for cloud infrastructure and automation."
-          description="Practical exposure built through 13 months of professional DevOps work at Athena Solutions."
+          description="Practical exposure built through my DevOps Engineer internship at Athena Solutions, cloud training, and hands-on projects."
           testid="skills-heading"
         />
 

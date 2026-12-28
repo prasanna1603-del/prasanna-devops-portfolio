@@ -12,29 +12,40 @@ export default function Experience() {
       <div className="max-w-4xl mx-auto px-4 sm:px-8">
         <SectionHeading
           eyebrow="PROFESSIONAL EXPERIENCE"
-          title="13 months of hands-on DevOps engineering at Athena Solutions."
-          description="From DevOps Engineer Intern to Junior DevOps Engineer — working alongside senior engineers on real cloud infrastructure."
+          title="Hands-on DevOps internship at Athena Solutions."
+          description="DevOps Engineer Intern (Jan 2026 – Mar 2026) — assisting senior engineers with AWS, Linux, Docker, Jenkins, Git, and CloudWatch."
           testid="experience-heading"
         />
 
         <div className="relative" data-testid="experience-timeline">
-          <div className="absolute left-[15px] sm:left-1/2 sm:-translate-x-1/2 top-0 bottom-0 w-px bg-gradient-to-b from-neon/60 via-viol/40 to-transparent" />
+          <div
+            className={`absolute top-0 bottom-0 w-px bg-gradient-to-b from-neon/60 via-viol/40 to-transparent ${
+              experiences.length > 1 ? "left-[15px] sm:left-1/2 sm:-translate-x-1/2" : "left-[15px]"
+            }`}
+          />
 
           <div className="space-y-14">
             {experiences.map((exp, i) => {
               const isOpen = open === i;
-              const alignRight = i % 2 === 1;
+              const isSingle = experiences.length === 1;
+              const alignRight = !isSingle && i % 2 === 1;
               return (
                 <Reveal key={exp.role} delay={0.05 * i}>
-                  <div className={`relative flex ${alignRight ? "sm:justify-end" : "sm:justify-start"}`}>
-                    <span className="absolute left-[9px] sm:left-1/2 sm:-translate-x-1/2 top-7 z-10">
+                  <div className={`relative flex ${isSingle ? "justify-start" : alignRight ? "sm:justify-end" : "sm:justify-start"}`}>
+                    <span
+                      className={`absolute top-7 z-10 ${
+                        isSingle ? "left-[9px]" : "left-[9px] sm:left-1/2 sm:-translate-x-1/2"
+                      }`}
+                    >
                       <span className="block h-3.5 w-3.5 rounded-full bg-neon border-2 border-ink shadow-glow-cyan" />
                       <span className="absolute inset-0 rounded-full bg-neon/50 animate-pulseRing" />
                     </span>
 
                     <div
                       data-testid={`experience-card-${i}`}
-                      className={`glass rounded-2xl w-[calc(100%-2.5rem)] sm:w-[calc(50%-2.5rem)] ml-10 sm:ml-0 transition-all duration-500 ${
+                      className={`glass rounded-2xl transition-all duration-500 ${
+                        isSingle ? "w-[calc(100%-2.5rem)] ml-10" : "w-[calc(100%-2.5rem)] sm:w-[calc(50%-2.5rem)] ml-10 sm:ml-0"
+                      } ${
                         isOpen ? "border-neon/40 shadow-glow-cyan" : "hover:border-neon/25"
                       }`}
                     >
